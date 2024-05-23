@@ -1,7 +1,7 @@
 ## 1) Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con que cláusulas.
 ## 2) Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
 (...)  para poder ejercer profesionalmente, debemos estar matriculados ante el Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba, según lo establece la Ley Nro 7642. 
-El consejo analizará cada caso de inscripción y determinara mediante resolución, si corresponde o no otorgar la matricula. 
+El consejo analizará cada caso de inscripción y determinará mediante resolución, si corresponde o no otorgar la matricula. 
 
 ## 3) Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial.
 ## 4) Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían accionar los demás.
