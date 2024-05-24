@@ -14,4 +14,6 @@ En particular, la adulteración de datos podría estar cubierta por el artículo
 Si una empresa informática en Argentina sufre una adulteración de su base de datos, podría denunciar el hecho ante las autoridades pertinentes, como la policía o la fiscalía, presentando evidencia de la adulteración. La investigación y el enjuiciamiento del delito estarían respaldados por la Ley de Delitos Informáticos y otras disposiciones del Código Penal Argentino, según corresponda.
 ## 7) Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.
 
+El artículo 20 de la Ley 7642/87 establece que el Tribunal Arbitral y de Disciplina juzgará las faltas cometidas en el ejercicio de la profesión.
+
 ## 8) Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.
