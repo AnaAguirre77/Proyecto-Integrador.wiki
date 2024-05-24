@@ -9,10 +9,14 @@ Consecuencias por No Matriculación: Las consecuencias pueden incluir multas, la
 
 ## 4) Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían accionar los demás.
 Divulgación de Datos Internos:
-Acciones Legales: En caso de divulgación de datos de la base de datos interna por parte de un miembro del equipo, se seguirán los siguientes pasos:
-Notificación Inmediata: Se notificará de inmediato a las autoridades correspondientes.
-Investigación Interna: Se llevará a cabo una investigación interna para determinar el alcance de la divulgación.
-Acciones Legales: Se procederá a demandar al responsable por violación de confidencialidad y se buscarán medidas cautelares para proteger los datos.
+Acciones Legales: 
+En caso de divulgación de datos de la base de datos interna por parte de un miembro del equipo, se seguirán los siguientes pasos:
+
+-Notificación Inmediata: Se notificará de inmediato a las autoridades correspondientes.
+
+-Investigación Interna: Se llevará a cabo una investigación interna para determinar el alcance de la divulgación.
+
+-Acciones Legales: Se procederá a demandar al responsable por violación de confidencialidad y se buscarán medidas cautelares para proteger los datos.
 
 ## 5) Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino.
 ## 6) Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a la empresa.
@@ -26,11 +30,18 @@ Si una empresa informática en Argentina sufre una adulteración de su base de d
 El artículo 20 de la Ley 7642/87 establece que el Tribunal Arbitral y de Disciplina juzgará las faltas cometidas en el ejercicio de la profesión.
 
 ## 8) Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.
-Cuando un cliente opta por cambiar el proveedor de un sistema, es esencial actuar de manera ética y profesional. De la siguiente manera:
+Cuando un cliente opta por cambiar el proveedor de un sistema, es esencial actuar de manera ética y profesional. 
+De la siguiente manera:
 Facilitar la Transición: Proporcionando toda la documentación técnica y de usuario para una transición sin problemas.
+
 Respetar Cláusulas Contractuales: Cumplir con las cláusulas de terminación y brindar soporte durante la transición.
+
 Mantener la Confidencialidad: Garantizar la confidencialidad de la información del cliente en todo momento.
+
 Profesionalidad: Mantener una actitud profesional y evitar desacreditar a otras partes involucradas.
+
 Documentación Completa: Entregar toda la documentación relevante para facilitar la continuidad del sistema.
+
 Comunicación Clara: Mantener una comunicación abierta y colaborar en la resolución de problemas.
+
 Responsabilidad Ética: Asumir la responsabilidad de dejar el sistema en condiciones adecuadas sin perjudicar al cliente.
