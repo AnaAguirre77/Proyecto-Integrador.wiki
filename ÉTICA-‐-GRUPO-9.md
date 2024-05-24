@@ -1,1 +1,0 @@
-_Las respuestas de la evidencia 2 se encuentran en su carpeta correspondiente._
