@@ -9,7 +9,8 @@
 > > 3. No competencia: Podría incluirse una cláusula que prohíba a los empleados y socios competir directamente con la empresa durante un cierto período de tiempo después de dejar la empresa.
 
 > > ## 2) Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
-> > (...)  para poder ejercer profesionalmente, debemos estar matriculados ante el Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba, según lo establece la Ley Nro 7642. 
+> > Los socios de la empresa, para poder ejercer profesionalmente, deben estar matriculados ante el Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba, según lo establece la Ley Nro 7642. 
+
 > > El consejo analizará cada caso de inscripción y determinará mediante resolución, si corresponde o no otorgar la matricula. 
 
 > > ## 3) Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial.
