@@ -5,11 +5,14 @@ El consejo analizará cada caso de inscripción y determinará mediante resoluci
 
 ## 3) Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial.
 Requisitos: Todos los profesionales en ciencias informáticas deben registrarse ante el Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba.
+
 Consecuencias por No Matriculación: Las consecuencias pueden incluir multas, la inhabilitación para ejercer la profesión legalmente en la provincia y posibles sanciones administrativas.
 
 ## 4) Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían accionar los demás.
 Divulgación de Datos Internos:
+
 Acciones Legales: 
+
 En caso de divulgación de datos de la base de datos interna por parte de un miembro del equipo, se seguirán los siguientes pasos:
 
 -Notificación Inmediata: Se notificará de inmediato a las autoridades correspondientes.
@@ -32,6 +35,7 @@ El artículo 20 de la Ley 7642/87 establece que el Tribunal Arbitral y de Discip
 ## 8) Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.
 Cuando un cliente opta por cambiar el proveedor de un sistema, es esencial actuar de manera ética y profesional. 
 De la siguiente manera:
+
 Facilitar la Transición: Proporcionando toda la documentación técnica y de usuario para una transición sin problemas.
 
 Respetar Cláusulas Contractuales: Cumplir con las cláusulas de terminación y brindar soporte durante la transición.
