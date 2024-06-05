@@ -6,7 +6,7 @@
 
 2.Verificación de requisitos: El Registro Nacional de Software verificará que el programa cumpla con los requisitos establecidos para su registro, incluyendo aspectos legales y técnicos.
 
-3.Pago de tasas: Es posible que debas abonar una tasa administrativa para que el programa sea registrado en el Registro Nacional de Software.
+3.Pago de tasas: En algunas ocasiones se pide una tasa administrativa para que el programa sea registrado en el Registro Nacional de Software.
 
 4.Emisión de certificado: Una vez que el programa cumpla con todos los requisitos, se emitirá un certificado de registro que acredite su inclusión en el Registro Nacional de Software.
 
