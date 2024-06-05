@@ -22,6 +22,23 @@ Además decidimos las siguientes acciones:
 
 
 ## 4. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.
+Al notar que nuestra base de datos ha sido adulterada en primera instancia decidimos verificar qué errores cometimos para que esos datos de los que somos responsables fueran adulterados. Para ello de manera urgente hicimos lo siguiente:
+
+****i.**** Documentar de forma exhaustiva la investigación que emprendimos para comprender cómo ocurrió la adulteración de datos, qué datos se vieron afectados y quién podría haber sido responsable.
+
+****ii.**** Revisamos accesos y privilegios:  Revisasmos y actualizaos los permisos de acceso a los sistemas y datos. Limitando el acceso solo a aquellos empleados que necesittaban tenerlo para realizar sus funciones laborales. Implementamos medidas como la autenticación de múltiples factores.,
+
+****iii.**** Monitoreo continuo de la red y sistemas: Implementamos herramientas de monitoreo de seguridad para detectar actividad sospechosa en tiempo real: la supervisión de registros de eventos, análisis de tráfico de red y detección de intrusiones.
+
+****iv.**** Copia de seguridad y recuperación de datos: Decidimos realizar copias de seguridad periódicas de los datos críticos y pruebas de recuperación para garantizar que pueda restaurar la integridad de los datos en caso de un incidente.
+
+****v.**** Concienciación del personal: capacitamos sobre las prácticas seguras de uso de sistemas y datos, así como la identificación de posibles señales de actividad maliciosa.
+
+****vi.**** Políticas de seguridad: Encuestamos a los miembros del grupo para asegurarnos de que todas las políticas estén claramente comunicadas y sean comprendidas por todos.
+
+****vii.**** Solicitar ayuda a expertos en ciberseguridad: debido a que ya cometimos un error previo decidimos acudir a profesionales con mayor conocimiento para fortalecer la seguridad de los sistemas y datos.
+
+Finalmente como descubrimos que el ataque fue realizado desde el extranjero, en EEUU, y ese país al igual que el nuestro forma parte del Convenio de Budapest sobre Ciberdelincuencia, nos decidimos a presentar una denuncia penal en Argentina amparados en la cooperación que el país extranjero debe brindarnos para la investigación y persecución de los responsables.
 
 ## 5. Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.
 
