@@ -2,7 +2,25 @@
 
 ## 1. Enumerar los pasos para que el programa sea parte del Registro Nacional de software.
 
+1.Registro del programa: Debes completar los formularios de registro proporcionados por el Registro Nacional de Software, incluyendo información detallada sobre el programa y su funcionalidad.
+
+2.Verificación de requisitos: El Registro Nacional de Software verificará que el programa cumpla con los requisitos establecidos para su registro, incluyendo aspectos legales y técnicos.
+
+3.Pago de tasas: Es posible que debas abonar una tasa administrativa para que el programa sea registrado en el Registro Nacional de Software.
+
+4.Emisión de certificado: Una vez que el programa cumpla con todos los requisitos, se emitirá un certificado de registro que acredite su inclusión en el Registro Nacional de Software.
+
+
+
 ## 2. Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software.
+
+1.Registro de la obra: Para salvaguardar el software bajo la Ley de Propiedad Intelectual, se recomienda registrar la obra en el organismo competente, como la Oficina Nacional de Derecho de Autor.
+
+2.Derechos de autor: El código programado está protegido automáticamente por la Ley de Propiedad Intelectual una vez que se crea, otorgando al creador derechos exclusivos sobre su uso y distribución.
+
+3.Contratos de licencia: Es importante establecer contratos de licencia claros y detallados que regulen el uso del software y protejan los derechos de autor del creador.
+
+4.Medidas contra la piratería: La Ley de Propiedad Intelectual establece sanciones para aquellos que reproduzcan o distribuyan el software sin autorización, brindando herramientas legales para protegerlo contra la piratería y la infracción de derechos de autor.
 
 ## 3. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.
 
