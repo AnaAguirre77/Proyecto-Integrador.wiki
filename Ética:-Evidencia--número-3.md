@@ -60,4 +60,18 @@ Finalmente como descubrimos que el ataque fue realizado desde el extranjero, en 
 
 ## 5. Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.
 
+La implementación de seguridad según la Ley de Protección de Datos Personales, en el contexto argentino (Ley Nacional de Protección de Datos Personales N° 25.326), implica seguir una serie de medidas para garantizar la protección adecuada de la información personal. Algunas de estas medidas incluyen:
+
+Identificación de datos sensibles: nuestra empresa debe identificar y clasificar los datos personales que manejamos, especialmente aquellos considerados sensibles según lo establecido por la ley.
+
+Consentimiento informado: Obtener el consentimiento informado de los individuos para el tratamiento de sus datos personales, explicando claramente la finalidad del tratamiento y cualquier otro aspecto relevante.
+
+Notificación de incidentes de seguridad: En caso de producirse un incidente de seguridad que afecte a los datos personales, nuestra empresa debe notificarlo a la autoridad de control.
+
 ## 6. Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar jurídicamente.
+
+Ley Nacional de Protección de Datos Personales N° 25.326. Además, como mencioné anteriormente, la provincia de Córdoba puede tener su propia legislación complementaria en materia de protección de datos.
+
+Para respaldar jurídicamente su denuncia, el usuario puede recopilar evidencia que demuestre la divulgación no autorizada de sus datos personales, como correos electrónicos, capturas de pantalla, registros de acceso, entre otros. También puede ser útil contar con el asesoramiento de un abogado especializado en protección de datos para determinar los pasos a seguir y las acciones legales a emprender, como la presentación de una denuncia ante la autoridad de control competente y la posible interposición de una demanda judicial por daños y perjuicios.
+
+
